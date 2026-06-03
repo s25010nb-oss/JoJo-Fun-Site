@@ -1,0 +1,102 @@
+/* Basic page settings */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0ff; /* Light purple JOJO-style background */
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+/* Header navigation bar */
+#main-header {
+    background-color: #4b0082; /* Deep purple */
+    padding: 15px;
+    text-align: center;
+}
+
+#main-header a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#main-header a:hover {
+    color: gold;
+}
+
+/* Main content section */
+section {
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #4b0082;
+}
+
+/* Headings */
+h1, h2 {
+    color: #4b0082;
+}
+
+/* Images */
+img {
+    max-width: 300px;
+    display: block;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 2px solid #4b0082;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+table th {
+    background-color: #4b0082;
+    color: white;
+    padding: 8px;
+}
+
+table td {
+    padding: 8px;
+    border: 1px solid #4b0082;
+}
+
+/* Form styling */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #4b0082;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+input[type="submit"] {
+    background-color: #4b0082;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: gold;
+    color: black;
+}
+
+/* Footer */
+#main-footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #4b0082;
+    color: white;
+    margin-top: 30px;
+}
